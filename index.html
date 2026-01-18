@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天気予報Webアプリ</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1 class="title">天気予報</h1>
+    <div id="areaSelectGroup" class="select__group--area">
+        <label class="select__label" for="areaSelect">地方</label>
+        <select id="areaSelect"></select>
+        <button id="areaSelectButton" class="search__button">検索</button>
+    </div>
+
+    <div id="prefectureSelectGroup" class="select__group--prefecture hide">
+        <label class="select__label" for="prefectureSelect">都道府県・地方</label>
+        <select id="prefectureSelect"></select>
+        <button id="prefectureSelectButton" class="search__button">検索</button>
+    </div>
+
+    <div id="error"></div>
+
+    <div id="weatherResult" class="card hide">
+        <h3 id="weatherResultTitle" class="card__title"></h3>
+        <p id="weatherText" class="card__text"></p>
+        <div id="tomorrowContent" class="tomorrow__content">
+            <p id="tomorrowText" class="tomorrow__text">明日の天気</p>
+            <button id="tomorrowButton" class="tomorrow__button">
+                <img src="images/double_arrow.png" alt="明日の天気">
+            </button>
+            <button id="dayAfterTomorrowButton" class="dayaftertomorrow__button hide">
+                <img src="images/double_arrow.png" alt="明後日の天気">
+            </button>
+        </div>
+    </div>
+
+    <button id="returnButton" class="return__button hide">地方選択へ戻る</button>
+
+    <script src="app.js"></script>
+</body>
+</html>
